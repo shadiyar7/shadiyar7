@@ -13,7 +13,7 @@
 *(production-style architectures with tests, CI, Docker Compose, ADRs, and real measured benchmarks)*
 
 - **[deltafunc_ai_router](https://github.com/shadiyar7/deltafunc_ai_router)** — Multi-service AI routing & fraud-detection platform (Python 3.12, FastAPI, Celery, Redis, PostgreSQL, Qdrant, RandomForest + Isolation Forest, safe read-only Text-to-SQL).
-- **dotnet-llm-gateway** *(in progress)* — Production LLM gateway in .NET 8 with streaming, Polly v8 resilience, `System.Threading.Channels` backpressure, and OpenTelemetry.
+- **[dotnet-llm-gateway](https://github.com/shadiyar7/dotnet-llm-gateway)** — Production-style LLM gateway in .NET 8 with SSE & SignalR streaming, Polly v8 resilience & fallback chains, bounded `Channel<T>` backpressure, OpenTelemetry + Prometheus/Grafana, `k6` benchmarks, and Testcontainers.
 - **fastapi-rag-mcp-agent** *(in progress)* — Hybrid RAG (`pgvector` + BM25) & MCP tool server in Python 3.12 / FastAPI with automated retrieval evals.
 - **outbox-reconciliation-engine** *(in progress)* — Event-driven financial reconciliation service in .NET 8 (Kafka, Transactional Outbox, idempotency, `k6` benchmarks).
 
