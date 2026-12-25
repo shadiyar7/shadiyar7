@@ -1,0 +1,21 @@
+### Hi, I'm Shadiyar Alakhan 👋
+
+**Senior Backend & AI Engineer** based in Astana, Kazakhstan (`Remote CET ±2h`).
+5+ years building high-load distributed backend systems (`1,000–2,000+ RPS`) and production **AI / LLM integration layers**.
+
+- **Core Stack:** C# / .NET 8 · ASP.NET Core · Python (FastAPI) · TypeScript / React
+- **AI / LLM Engineering:** OpenAI & Anthropic-compatible APIs · SSE/WebSocket streaming · RAG (`pgvector` / Qdrant) · MCP servers · resilience (retries, circuit breakers, backpressure) · AI-assisted workflows (Claude Code, GitHub Copilot)
+- **Data & Messaging:** PostgreSQL · MS SQL Server · Redis · MongoDB · Elasticsearch · Kafka · RabbitMQ · Transactional Outbox
+- **Observability & Cloud:** OpenTelemetry · Prometheus · Grafana · Docker · GitHub Actions / GitLab CI · AWS (EC2, S3)
+- **Languages:** Russian (Fluent) · English (Intermediate, B1)
+
+#### Featured Projects
+*(production-style architectures with tests, CI, Docker Compose, ADRs, and real measured benchmarks)*
+
+- **[deltafunc_ai_router](https://github.com/shadiyar7/deltafunc_ai_router)** — Multi-service AI routing & fraud-detection platform (Python 3.12, FastAPI, Celery, Redis, PostgreSQL, Qdrant, RandomForest + Isolation Forest, safe read-only Text-to-SQL).
+- **dotnet-llm-gateway** *(in progress)* — Production LLM gateway in .NET 8 with streaming, Polly v8 resilience, `System.Threading.Channels` backpressure, and OpenTelemetry.
+- **fastapi-rag-mcp-agent** *(in progress)* — Hybrid RAG (`pgvector` + BM25) & MCP tool server in Python 3.12 / FastAPI with automated retrieval evals.
+- **outbox-reconciliation-engine** *(in progress)* — Event-driven financial reconciliation service in .NET 8 (Kafka, Transactional Outbox, idempotency, `k6` benchmarks).
+
+#### Connect
+[LinkedIn](https://www.linkedin.com/in/shadiyar-alakhan) · `shadiyar.alakhan@gmail.com` · Telegram: `@shadiyar7`
